@@ -1,7 +1,7 @@
 /*hamburger menu*/
 
-const menuBtn = document.querySelector("#menu-btn");
-const navLinks = document.querySelector(".nav-links");
+const menuBtn = document.querySelector("#menubtn");
+const navLinks = document.querySelector(".navlinks");
 menuBtn.addEventListener("click", () => {
     navLinks.classList.toggle("active");
     const isOpen = navLinks.classList.contains("active");
@@ -11,7 +11,7 @@ menuBtn.addEventListener("click", () => {
 
 /* closing menu*/
 
-const navItems = document.querySelectorAll(".nav-links a");
+const navItems = document.querySelectorAll(".navlinks a");
 navItems.forEach(link => {
     link.addEventListener("click", () => {
         navLinks.classList.remove("active");
@@ -49,7 +49,7 @@ window.addEventListener("scroll", () => {
 });
 /*  contact form*/
 
-const contactForm = document.querySelector("#contact-form");
+const contactForm = document.querySelector("#contactform");
 const formButton = contactForm.querySelector('button[type="submit"]');
 const formMessage = document.createElement("p");
 
@@ -79,10 +79,10 @@ formMessage.textContent = `Thank you, ${name}! Your message is ready, `;
 
 const themeBtn = document.querySelector("#theme-btn");
 
-// Load saved theme or use dark mode
+
 let currentTheme = localStorage.getItem("theme") || "dark";
 
-// Apply theme
+
 function applyTheme(theme) {
 
 document.body.setAttribute("data-theme", theme);
@@ -97,9 +97,9 @@ themeBtn.textContent = theme === "dark" ? "☀️" : "🌙";
 
 }
 
-// Apply theme when website loads
+
 applyTheme(currentTheme);
-// Toggle theme on click
+
 themeBtn.addEventListener("click", () => {
 
 currentTheme = currentTheme === "dark" ? "light" : "dark";
