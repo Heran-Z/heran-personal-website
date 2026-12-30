@@ -1,44 +1,28 @@
+
+<?php
+$pageTitle = "Heran | Creative Developer & Designer";
+?>
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title><?php echo htmlspecialchars($pageTitle); ?></title>
+
     <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <title>My Portfolio | Creative Developer</title>
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <nav class="navbar">
-           <a href="#home" class="logo">
-    <span class="logoicon"> H
-    </span>
-    <span class="logotext">
-        HERAN<small>CREATIVE DEVELOPER</small>
-    </span>
-</a>
-           <ul class="navlinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#journey">Journey</a></li>
-                <li><a href="#works">My Works</a></li>
-                <li><a href="#Creative">Creative</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="theme-btn" id="theme-btn"
-        aria-label="Switch to light mode">☀️</button>
-            <button class="menubtn" id="menubtn">
-                	&#9776;
-            </button>
-        </nav>
-    </header>
-    <!-- home section -->
+
+    <?php include "header.php"; ?>
+
     <section id="home" class="home">
-        <div class="homecontent">
+       <div class="homecontent">
             <p class="intro">HELLO, I'M</p>
             <h1>Heran</h1>
             <h2>
@@ -60,17 +44,15 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         </div>
 
         <div class="homeimage">
-            <img src="profile.jpg"
+            <img src="images/profile.jpg"
                  alt="My profile">
         </div>
 
     </section>
 
-
-    <!-- about section -->
+   
     <section id="about" class="about">
-
-        <div class="sectionheading">
+      <div class="sectionheading">
             <p>GET TO KNOW ME</p>
             <h2>About Me</h2>
         </div>
@@ -129,10 +111,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
     </section>
 
-<!-- journey section -->
-<section class="journey" id="journey">
-
-    <div class="sectionheader">
+  
+    <section id="journey" class="journey">
+        <div class="sectionheader">
         <h2>My <span>Journey</span></h2>
         <p>A little story about where I started, what I'm building, and where I'm heading.</p>
     </div>
@@ -162,7 +143,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 </p>
             </div>
         </div>
-
         <div class="timelineitem">
             <div class="timelinedot"></div>
             <div class="timelinecontent">
@@ -200,14 +180,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         </div>
 
     </div>
+    </section>
 
-</section>
-
-
-    <!-- my works section -->
+  
     <section id="works" class="works">
-
-        <div class="sectionheading">
+         <div class="sectionheading">
             <p>WHAT I'VE CREATED</p>
             <h2>My Works</h2>
         </div>
@@ -215,7 +192,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="workcontainer">
 
             <div class="workcard">
-                <img src="Bookwise.png"
+                <img src="images/Bookwise.png"
                      alt="Bookwise project">
 
                 <div class="workinfo">
@@ -226,7 +203,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </div>
 
             <div class="workcard">
-                <img src="Nexora.png"
+                <img src="images/Nexora.png"
                      alt="Nexora project">
 
                 <div class="workinfo">
@@ -237,7 +214,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </div>
 
             <div class="workcard">
-                <img src="ShopHub.webp"
+                <img src="images/ShopHub.webp"
                      alt="ShopHub project">
 
                 <div class="workinfo">
@@ -248,7 +225,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </div>
 
             <div class="workcard">
-                <img src="creative.webp"
+                <img src="images/creative.webp"
                      alt="Graphic design project">
 
                 <div class="workinfo">
@@ -259,89 +236,66 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </div>
 
         </div>
-
     </section>
 
-
-    <!-- creative or gallery section-->
-    <section id="Creative" class="gallery">
-        <div class="sectionheading">
+    
+    <section id="creative" class="gallery">
+       <div class="sectionheading">
             <p>MY CREATIVE WORLD</p>
             <h2>Gallery</h2>
         </div>
         <div class="gallerycontainer">
-            <img src="savory gr.png"
+            <img src="images/savory gr.png"
                  alt="Creative design 1">
 
-            <img src="novanest.png"
+            <img src="images/novanest.png"
                  alt="Creative design 2">
 
-            <img src="webdesigns.png"
+            <img src="images/webdesigns.png"
                  alt="Creative design 3">
         </div>
 
     </section>
 
-    <!-- contact section -->
+   
     <section id="contact" class="contact">
 
         <div class="sectionheading">
             <p>LET'S CONNECT</p>
             <h2>Contact Me</h2>
         </div>
-        <form id="contactform">
 
-            <input type="text"
-                   placeholder="Your Name"
-                   required>
+        <form action="contact.php" method="POST">
 
-            <input type="email"
-                   placeholder="Your Email"
-                   required>
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required
+            >
 
-            <textarea placeholder="Your Message"
-                      required></textarea>
+            <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                name="message"
+                placeholder="Your Message"
+                required
+            ></textarea>
 
             <button type="submit" class="btn">
                 Send Message
             </button>
+
         </form>
+
     </section>
 
-    <!-- footer -->
-    <footer>
-        <div class="socialicons">
-
-    <a href="https://www.linkedin.com/in/heran-zelalem-695aba347?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-       target="_blank" 
-       aria-label="LinkedIn">
-        <i class="fa-brands fa-linkedin-in"></i>
-    </a>
-
-    <a href="https://t.me/Roxie92"
-       target="_blank" 
-       aria-label="Telegram">
-        <i class="fa-brands fa-telegram"></i>
-    </a>
-
-    <a href="https://www.instagram.com/herii_xie?utm_source=qr&bqrl=MXNrOWZvcDVnOTZqaA=="
-       target="_blank" 
-       aria-label="Instagram">
-        <i class="fa-brands fa-instagram"></i>
-    </a>
-
-    <a href="https://github.com/Heran-Z"
-       target="_blank"
-       aria-label="GitHub">
-        <i class="fa-brands fa-github"></i>
-    </a>
-
-</div>
-    
-        <p>© 2026 Heran Zelalem. All Rights Reserved.</p>
-        <p>Designed & Built with Creativity.</p>
-    </footer>
-
+    <?php include  "footer.php"; ?>
 
     <script src="script.js"></script>
 
